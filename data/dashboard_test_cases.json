@@ -1,0 +1,239 @@
+[
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "Full Stack Java Developer",
+    "analysisScore": 45,
+    "missingSkills": [
+      "Microservices Architecture",
+      "Cloud Platforms (AWS, Azure, GCP)",
+      "CI/CD (e.g., Jenkins, GitLab CI/CD, GitHub Actions)",
+      "Docker",
+      "Kubernetes",
+      "Unit Testing Frameworks (e.g., JUnit, Mockito)",
+      "Integration Testing",
+      "Security Frameworks (e.g., Spring Security)",
+      "SQL (advanced usage, schema design)",
+      "PostgreSQL (proven usage)",
+      "MySQL (proven usage)",
+      "Hibernate (proven usage)",
+      "JPA (proven usage)",
+      "RxJS (proven usage)",
+      "Clean Architecture (proven usage)",
+      "SOLID Principles (proven usage)",
+      "Design Patterns (proven usage)",
+      "Maven",
+      "Gradle"
+    ],
+    "skillCount": 19
+  },
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "Java Developer",
+    "analysisScore": 55,
+    "missingSkills": [
+      "Strong programming fundamentals",
+      "Good communication skills",
+      "React",
+      "Clean Architecture",
+      "SOLID Principles",
+      "Design Patterns",
+      "Problem Solving",
+      "Autonomy"
+    ],
+    "skillCount": 8
+  },
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "React Developer",
+    "analysisScore": 50,
+    "missingSkills": [
+      "Strong programming fundamentals",
+      "3+ years of experience in the specific tech stack",
+      "Good communication and teamwork skills"
+    ],
+    "skillCount": 3
+  },
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "React Developer",
+    "analysisScore": 50,
+    "missingSkills": [
+      "Strong programming fundamentals",
+      "3+ years of experience in the specific tech stack",
+      "Good communication and teamwork skills"
+    ],
+    "skillCount": 3
+  },
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "AI Researcher",
+    "analysisScore": 35,
+    "missingSkills": [
+      "Good communication and teamwork skills",
+      "Strong programming fundamentals"
+    ],
+    "skillCount": 2
+  },
+  {
+    "userId": "019da552-ddf2-72fb-8bf5-a36a2ded3470",
+    "targetRole": "Backend Developer",
+    "analysisScore": 25,
+    "missingSkills": [
+      "Communication skills",
+      "Teamwork skills",
+      "Proven experience with specific tech stack (beyond planned projects)"
+    ],
+    "skillCount": 3
+  },
+  {
+    "userId": "019da552-ddf2-72fb-8bf5-a36a2ded3470",
+    "targetRole": "DevOps Engineer",
+    "analysisScore": 75,
+    "missingSkills": [
+      "Monitoring Tools (e.g., Prometheus, Grafana)",
+      "Logging Tools (e.g., ELK Stack, Splunk)",
+      "Observability Platforms (e.g., Datadog, New Relic)"
+    ],
+    "skillCount": 3
+  },
+  {
+    "userId": "019d3616-3c79-7e77-9325-58b177078ad0",
+    "targetRole": "AI Researcher",
+    "analysisScore": 0,
+    "missingSkills": [
+      "Strong programming fundamentals",
+      "Good communication and teamwork skills"
+    ],
+    "skillCount": 2
+  },
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "Security Engineer",
+    "analysisScore": 15,
+    "missingSkills": [
+      "Communication skills",
+      "Teamwork skills",
+      "Application Security (practical experience)",
+      "Secure Coding Practices (practical experience)",
+      "Vulnerability Management",
+      "Threat Modeling",
+      "Security Architecture",
+      "Cloud Security (practical experience beyond academy badge)",
+      "Network Security (practical experience beyond certification)",
+      "System Security (practical experience beyond certification)",
+      "Incident Response",
+      "Security Tools (e.g., SIEM, IDS/IPS, WAF)"
+    ],
+    "skillCount": 12
+  },
+  {
+    "userId": "019d9158-0683-7a4c-af16-1d17e8902140",
+    "targetRole": "Cybersecurity Analyst",
+    "analysisScore": 20,
+    "missingSkills": [
+      "Good communication and teamwork skills",
+      "Cybersecurity domain knowledge (e.g., vulnerability assessment, incident response, security tools, network security, SIEM)",
+      "Practical experience with security frameworks or methodologies"
+    ],
+    "skillCount": 3
+  },
+  {
+    "userId": "019d3616-3c79-7e77-9325-58b177078ad0",
+    "targetRole": "React Developer",
+    "analysisScore": 0,
+    "missingSkills": [
+      "Strong programming fundamentals",
+      "Good communication and teamwork skills"
+    ],
+    "skillCount": 2
+  },
+  {
+    "userId": "019d3616-3c79-7e77-9325-58b177078ad0",
+    "targetRole": "Data Scientist",
+    "analysisScore": 0,
+    "missingSkills": [
+      "Strong programming fundamentals",
+      "Good communication and teamwork skills"
+    ],
+    "skillCount": 2
+  },
+  {
+    "userId": "019d3616-3c79-7e77-9325-58b177078ad0",
+    "targetRole": "Full Stack Developer",
+    "analysisScore": 25,
+    "missingSkills": [
+      "Strong programming fundamentals (beyond basic project application)",
+      "Good communication skills",
+      "Teamwork skills",
+      "C (proven application)",
+      "Java (proven application)",
+      "Docker (proven application)",
+      "Kubernetes (proven application)",
+      "AWS (proven practical experience)"
+    ],
+    "skillCount": 8
+  },
+  {
+    "userId": "019d3616-3c79-7e77-9325-58b177078ad0",
+    "targetRole": "Lead Software Engineer",
+    "analysisScore": 65,
+    "missingSkills": [
+      "Leadership in Full-Stack Development",
+      "Designing for Scalability",
+      "Deep Expertise in Architecting Cloud-Native Solutions"
+    ],
+    "skillCount": 3
+  },
+  {
+    "userId": "019d3435-b4f1-7e83-a497-94ef107f661d",
+    "targetRole": "Security Engineer",
+    "analysisScore": 25,
+    "missingSkills": [
+      "Deep security engineering expertise (e.g., threat modeling, vulnerability assessment, secure SDLC, network security, incident response, advanced cryptography, security auditing, compliance frameworks, penetration testing, secure code review)",
+      "AWS (proven experience)",
+      "Docker (proven experience)",
+      "Communication skills",
+      "Teamwork skills",
+      "Java (proven experience)",
+      "C (proven experience)",
+      "MySQL (proven experience)",
+      "Oracle (proven experience)",
+      "pytest (proven experience)",
+      "JUnit (proven experience)",
+      "Jest (proven experience)",
+      "Vite (proven experience)"
+    ],
+    "skillCount": 13
+  },
+  {
+    "userId": "019d3435-b4f1-7e83-a497-94ef107f661d",
+    "targetRole": "AI Researcher",
+    "analysisScore": 15,
+    "missingSkills": [
+      "AI/ML algorithms",
+      "Machine Learning frameworks (e.g., TensorFlow, PyTorch, scikit-learn)",
+      "Data Science",
+      "Research methodologies",
+      "Statistical modeling",
+      "Natural Language Processing (NLP)",
+      "Computer Vision",
+      "Deep Learning",
+      "Strong evidence of communication and teamwork skills in a research context"
+    ],
+    "skillCount": 9
+  },
+  {
+    "userId": "019d3435-b4f1-7e83-a497-94ef107f661d",
+    "targetRole": "C# .NET Developer",
+    "analysisScore": 10,
+    "missingSkills": [
+      "C#",
+      ".NET",
+      "Communication skills",
+      "Teamwork skills",
+      "Proven Docker experience",
+      "Proven Kubernetes experience"
+    ],
+    "skillCount": 6
+  }
+]

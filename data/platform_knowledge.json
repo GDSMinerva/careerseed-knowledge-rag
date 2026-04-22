@@ -1,0 +1,282 @@
+[
+  {
+    "id": "pk_0",
+    "text": "CV Analysis: Users upload a PDF CV. Text is extracted using PdfPig. If the CV is text-based, Gemini analyzes it and returns a JSON with match score, detected skills, missing skills, strengths, weaknesses, and recommendations."
+  },
+  {
+    "id": "pk_1",
+    "text": "CV Analysis limitation: Only text-based PDFs are supported. Scanned or image-based CVs cannot have text extracted by PdfPig. These trigger a graceful fallback — the system returns a flag and the user is asked to re-upload a text-layer PDF."
+  },
+  {
+    "id": "pk_2",
+    "text": "CV Scoring: The scoring system is deliberately strict. It uses an EXTREMELY STRICT technical recruiter persona and only credits skills that are explicitly proven by project evidence in the CV, not merely listed."
+  },
+  {
+    "id": "pk_3",
+    "text": "CV Score bands: 90-100 is exceptional and rare. 75-89 is strong. 55-74 is adequate mid-level. 35-54 is developing junior level. Below 35 means fundamental mismatches with the role."
+  },
+  {
+    "id": "pk_4",
+    "text": "Job Matching: The cv-job-matcher Python microservice uses SBERT semantic embeddings combined with BM25 keyword search (hybrid retrieval) and a cross-encoder reranker. Match scores are normalized to 0-100."
+  },
+  {
+    "id": "pk_5",
+    "text": "Job Match interpretation: A match score below 30 indicates significant skill misalignment. A score above 70 is considered a strong fit. Improving the match score requires re-analyzing the CV with a more accurate target job title."
+  },
+  {
+    "id": "pk_6",
+    "text": "Interview Prep: The AI generates technical MCQ and Yes/No questions tailored to the target role and detected skills. Each new session produces a completely different set of questions."
+  },
+  {
+    "id": "pk_7",
+    "text": "Dashboard AI Insights: The dashboard shows AI-generated personalized insights refreshed every 24 hours per user. The insights are cached in the DashboardInsights database table."
+  },
+  {
+    "id": "pk_8",
+    "text": "Learning Path: The learning path is generated from the missing skills identified in the latest CV analysis. Completing the CV analysis with a correct target role is required before a learning path is generated."
+  },
+  {
+    "id": "pk_9",
+    "text": "Readiness Score: A composite score measuring how prepared the user is for their target role. It is derived from the latest CV analysis score and the skills mastered in the user's skill profile."
+  },
+  {
+    "id": "pk_10",
+    "text": "FAQ: Why is my CV score low? The system only credits skills proven by concrete project evidence. Add measurable outcomes to each work experience entry to improve the score."
+  },
+  {
+    "id": "pk_11",
+    "text": "FAQ: Why is my job match score low? Re-analyze the CV with the most accurate target job title possible, then retrigger matching from the Jobs page."
+  },
+  {
+    "id": "pk_12",
+    "text": "FAQ: Interview questions seem to repeat. Click New Session — every new session generates a completely fresh set of AI questions."
+  },
+  {
+    "id": "pk_13",
+    "text": "FAQ: The chatbot does not know about my recent CV upload. The chatbot fetches live profile data before every message. You must click Analyze on the Profile page first and wait for the analysis to complete."
+  },
+  {
+    "id": "pk_14",
+    "text": "FAQ: My readiness score has not changed. Upload an updated CV and re-analyze it against your target role. The readiness score updates from the latest analysis result."
+  },
+  {
+    "id": "pk_15",
+    "text": "Navigation: Dashboard is at /user/dashboard. Profile and CV upload is at /user/profile. Jobs and matching is at /user/jobs. Learning path and courses is at /user/learning. Interview preparation is at /user/interview. Chatbot support is at /user/support."
+  },
+  {
+    "id": "pk_16",
+    "text": "AI / LLM Integration — Technical Core Documentation"
+  },
+  {
+    "id": "pk_17",
+    "text": "1. Overview of the LLM Integration\nThe CareerSeed platform distinguishes itself by leveraging advanced Large Language Models (LLM) to perform contextual and semantic mapping between user CVs and targeted job listings. Rather than relying on rigid keyword matching, the LLM integration parses the nuances of professional experiences to derive meaningful competence coverage, thus enabling realistic matching and targeted upskilling recommendations."
+  },
+  {
+    "id": "pk_18",
+    "text": "2. Input Parameters\nWhen analyzing a candidate's profile against an opportunity, the AI service requires specific inputs formatted consistently by the Backend:"
+  },
+  {
+    "id": "pk_19",
+    "text": "* **CV Data:** The raw text content extracted physically from the uploaded PDF/DOCX document via the internal `PdfParser`.\n* **Job Descriptions:** Either the description corresponding to a fetched Job listing, or custom criteria inserted by the user.\n* **Additional Factors:** Contextual guidelines embedded directly into the system prompt (e.g., instructing the model to remain objective, infer soft skills from achievements, and format output as strict JSON)."
+  },
+  {
+    "id": "pk_20",
+    "text": "3. Processing Pipeline\nThe LLM integration acts as a seamless middleware within the user's workflow:"
+  },
+  {
+    "id": "pk_21",
+    "text": "4. Output Schema\nThe standardized JSON generated by the LLM dictates the user experience entirely."
+  },
+  {
+    "id": "pk_22",
+    "text": "Example Payload Built for the LLM Prompt"
+  },
+  {
+    "id": "pk_23",
+    "text": "Example AI Response (Deserialized internally to `CvAnalysisDto`)"
+  },
+  {
+    "id": "pk_24",
+    "text": "7. Known Limitations & Graceful Degradation: Image-Based PDFs"
+  },
+  {
+    "id": "pk_25",
+    "text": "The Challenge of Scanned CVs\n`PdfPig` is a text-layer parser. If a user uploads a scanned document or a PDF exported as pure images (without an embedded text layer), `PdfPig` extracts `0` characters."
+  },
+  {
+    "id": "pk_26",
+    "text": "Attempted Solutions & Free-Tier Limitations\nTo overcome this, an attempt was made to use Gemini's Multimodal (Vision) capabilities by passing the raw PDF bytes as an `inlineData` part (Base64) to the Gemini engine (`gemini-2.0-flash` / `gemini-1.5-flash`)."
+  },
+  {
+    "id": "pk_27",
+    "text": "While Gemini natively supports reading PDFs as images, **Google enforces extremely restrictive quotas for multimodal/document requests on free-tier API keys** (often exhausting the quota and returning `429 Too Many Requests` on the very first call)."
+  },
+  {
+    "id": "pk_28",
+    "text": "Converting PDF pages to raw images manually in C# (to bypass the document quota) requires heavy native dependencies (e.g., `PdfiumViewer` or `Magick.NET`), which bloat the backend and reduce deployment portability."
+  },
+  {
+    "id": "pk_29",
+    "text": "The Accepted Solution: Graceful Degradation\nGiven the constraints of maintaining a fast, free, and lightweight architecture, the system deliberately **accepts this limitation** and handles it gracefully:"
+  },
+  {
+    "id": "pk_30",
+    "text": "Documentation Côté Utilisateur — Backend CareerSeed"
+  },
+  {
+    "id": "pk_31",
+    "text": "Le backend est une **API Web ASP.NET Core 10** qui sert une plateforme de carrière alimentée par l'IA. Les utilisateurs peuvent gérer leur profil, télécharger et analyser des CVs, parcourir et sauvegarder des offres d'emploi, simuler des entretiens, s'inscrire à des formations, gérer un plan d'apprentissage, et ouvrir des tickets de support. Toutes les données sont stockées dans une base **PostgreSQL** accessible via **Entity Framework Core 10**."
+  },
+  {
+    "id": "pk_32",
+    "text": "Le projet suit une **architecture en couches** claire :"
+  },
+  {
+    "id": "pk_33",
+    "text": "Chaque couche a une responsabilité précise. Les contrôleurs se contentent d'acheminer les requêtes. Les services contiennent la logique métier. Les repositories isolent les requêtes en base de données."
+  },
+  {
+    "id": "pk_34",
+    "text": "Chaque service et repository est enregistré dans `Program.cs` via le conteneur DI intégré d'ASP.NET :"
+  },
+  {
+    "id": "pk_35",
+    "text": "`AddScoped` signifie qu'**une nouvelle instance est créée par requête HTTP** — c'est le choix standard pour les services connectés à la base de données, car le `DbContext` d'EF Core est lui aussi scopé."
+  },
+  {
+    "id": "pk_36",
+    "text": "Chaque service possède une interface correspondante, par exemple `IUserService` / `UserService`. Les contrôleurs dépendent uniquement de l'interface, jamais de la classe concrète. Cela facilite les tests unitaires et les remplacements de composants."
+  },
+  {
+    "id": "pk_37",
+    "text": "Comment l'identité de l'utilisateur est extraite du JWT"
+  },
+  {
+    "id": "pk_38",
+    "text": "Chaque endpoint authentifié extrait le `Guid` de l'utilisateur depuis le JWT via cette méthode utilitaire — sans aucune requête supplémentaire en base de données :"
+  },
+  {
+    "id": "pk_39",
+    "text": "- `User` désigne le `ClaimsPrincipal` — l'objet ASP.NET représentant l'utilisateur connecté, construit par le middleware JWT.\n- Le `Guid` utilisateur est stocké sous le claim `NameIdentifier` au moment de la connexion dans `TokenService`.\n- **Conséquence sécurité :** un utilisateur A ne peut jamais accéder aux données de l'utilisateur B, même s'il manipule l'URL — l'ID vient toujours du token signé."
+  },
+  {
+    "id": "pk_40",
+    "text": "PostgreSQL via Npgsql impose `DateTimeKind.Utc`. Toutes les dates sont créées avec `DateTime.UtcNow`. L'utilisation de `DateTime.Now` est proscrite pour éviter les exceptions Npgsql en production."
+  },
+  {
+    "id": "pk_41",
+    "text": "Entités de la base de données (`Entities/`)"
+  },
+  {
+    "id": "pk_42",
+    "text": "1. Profil Utilisateur (`UserController` → `UserService`)"
+  },
+  {
+    "id": "pk_43",
+    "text": "**Préfixe de route :** `api/user`  \n**Auth :** Tous les endpoints nécessitent un JWT valide (`[Authorize]`)"
+  },
+  {
+    "id": "pk_44",
+    "text": "**Exemple clé — upload de fichiers :**\n```csharp\n[HttpPost(\"profile/avatar\")]\n[Consumes(\"multipart/form-data\")]\npublic async Task<IActionResult> UploadAvatar(IFormFile file)\n{\n    if (file is null || file.Length == 0)\n        return BadRequest(\"Aucun fichier fourni.\");"
+  },
+  {
+    "id": "pk_45",
+    "text": "var userId = GetCurrentUserId();\n    var url = await userService.UploadAvatarAsync(userId, file);\n    return url is null\n        ? StatusCode(500, \"Échec de l'upload.\")\n        : Ok(new { avatarUrl = url });\n}\n```"
+  },
+  {
+    "id": "pk_46",
+    "text": "Le helper `CloudinaryService` upload le fichier sur Cloudinary. L'ancienne image est supprimée du cloud si elle existait. L'URL Cloudinary sécurisée est persistée dans `UserProfile.AvatarUrl`."
+  },
+  {
+    "id": "pk_47",
+    "text": "2. Analyse de CV (`UserService` → `PdfParser` + `JobRepository`)"
+  },
+  {
+    "id": "pk_48",
+    "text": "L'analyse de CV est l'une des fonctionnalités centrales de CareerSeed."
+  },
+  {
+    "id": "pk_49",
+    "text": "**Corps de la requête — `POST /api/user/cv/{cvId}/analyze` :**"
+  },
+  {
+    "id": "pk_50",
+    "text": "Deux modes possibles :\n- `\"sample\"` → le service charge le `Job` depuis la DB via `jobId`. La description de l'offre et ses `RequirementsJson` servent de référence pour l'analyse.\n- `\"custom\"` → le texte libre `jobDescription` fourni par l'utilisateur sert de référence."
+  },
+  {
+    "id": "pk_51",
+    "text": "3. Matching d'Emploi (`JobController` → `JobService`)"
+  },
+  {
+    "id": "pk_52",
+    "text": "**Préfixe de route :** `api/jobs`  \n**Auth :** La navigation est publique. Sauvegarder et obtenir le score de correspondance nécessitent un JWT."
+  },
+  {
+    "id": "pk_53",
+    "text": "**Conception clé — authentification optionnelle :**"
+  },
+  {
+    "id": "pk_54",
+    "text": "Si l'appelant est anonyme, `TryGetUserId()` retourne `null` et le service omet le champ `isSaved`. S'il est authentifié, la réponse inclut l'état de sauvegarde pour chaque offre."
+  },
+  {
+    "id": "pk_55",
+    "text": "4. Simulateur d'Entretien (`InterviewController` → `InterviewService`)"
+  },
+  {
+    "id": "pk_56",
+    "text": "**Préfixe de route :** `api/interview`  \n**Auth :** Tous les endpoints nécessitent un JWT valide."
+  },
+  {
+    "id": "pk_57",
+    "text": "5. Formations et Parcours d'Apprentissage"
+  },
+  {
+    "id": "pk_58",
+    "text": "**Préfixes de route :** `api/courses` et `api/learning-plan`  \n**Auth :** Tous les endpoints nécessitent un JWT valide."
+  },
+  {
+    "id": "pk_59",
+    "text": "Formations (`CoursesController` → `CourseService`)"
+  },
+  {
+    "id": "pk_60",
+    "text": "Parcours d'Apprentissage (`LearningPlansController` → `LearningPlanService`)"
+  },
+  {
+    "id": "pk_61",
+    "text": "6. Support & Feedback (`SupportController` → `SupportService`)"
+  },
+  {
+    "id": "pk_62",
+    "text": "**Préfixe de route :** `api/support`  \n**Auth :** Tous les endpoints nécessitent un JWT valide."
+  },
+  {
+    "id": "pk_63",
+    "text": "7. Tableau de Bord Utilisateur (`DashboardController` → `DashboardService`)"
+  },
+  {
+    "id": "pk_64",
+    "text": "**Route :** `GET /api/dashboard`  \n**Auth :** JWT valide requis."
+  },
+  {
+    "id": "pk_65",
+    "text": "Les métriques aléatoires sont délibérées — elles représentent des données sans valeur persistante naturelle en base, calculées à la demande pour économiser du stockage."
+  },
+  {
+    "id": "pk_66",
+    "text": "8. Export de Données & PDF (`ExportController` → `ExportService`)"
+  },
+  {
+    "id": "pk_67",
+    "text": "**Préfixe de route :** `api/user/export`  \n**Auth :** Tous les exports sont strictement limités à l'utilisateur authentifié (`userId` extrait du JWT)."
+  },
+  {
+    "id": "pk_68",
+    "text": "Tous les fichiers personnels (CVs, Avatars) sont désormais hébergés sur le cloud via **Cloudinary**. Cette architecture stateless garantit aucune perte de données, un temps de chargement optimisé via CDN, et la compatibilité parfaite des conteneurs."
+  },
+  {
+    "id": "pk_69",
+    "text": "`AppDbContext.OnModelCreating` insère les données initiales avec des GUIDs fixes pour garantir l'idempotence (jamais de doublons lors de re-migrations) :"
+  }
+]

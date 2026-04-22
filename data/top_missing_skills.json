@@ -1,0 +1,204 @@
+{
+  "top_50_missing_skills": [
+    [
+      "strong programming fundamentals",
+      7
+    ],
+    [
+      "good communication and teamwork skills",
+      7
+    ],
+    [
+      "teamwork skills",
+      5
+    ],
+    [
+      "communication skills",
+      4
+    ],
+    [
+      "3+ years of experience in the specific tech stack",
+      2
+    ],
+    [
+      "good communication skills",
+      2
+    ],
+    [
+      "strong programming fundamentals (beyond basic project application)",
+      1
+    ],
+    [
+      "c (proven application)",
+      1
+    ],
+    [
+      "java (proven application)",
+      1
+    ],
+    [
+      "docker (proven application)",
+      1
+    ],
+    [
+      "kubernetes (proven application)",
+      1
+    ],
+    [
+      "aws (proven practical experience)",
+      1
+    ],
+    [
+      "cybersecurity domain knowledge (e.g., vulnerability assessment, incident response, security tools, network security, siem)",
+      1
+    ],
+    [
+      "practical experience with security frameworks or methodologies",
+      1
+    ],
+    [
+      "react",
+      1
+    ],
+    [
+      "clean architecture",
+      1
+    ],
+    [
+      "solid principles",
+      1
+    ],
+    [
+      "design patterns",
+      1
+    ],
+    [
+      "problem solving",
+      1
+    ],
+    [
+      "autonomy",
+      1
+    ],
+    [
+      "application security (practical experience)",
+      1
+    ],
+    [
+      "secure coding practices (practical experience)",
+      1
+    ],
+    [
+      "vulnerability management",
+      1
+    ],
+    [
+      "threat modeling",
+      1
+    ],
+    [
+      "security architecture",
+      1
+    ],
+    [
+      "cloud security (practical experience beyond academy badge)",
+      1
+    ],
+    [
+      "network security (practical experience beyond certification)",
+      1
+    ],
+    [
+      "system security (practical experience beyond certification)",
+      1
+    ],
+    [
+      "incident response",
+      1
+    ],
+    [
+      "security tools (e.g., siem, ids/ips, waf)",
+      1
+    ],
+    [
+      "microservices architecture",
+      1
+    ],
+    [
+      "cloud platforms (aws, azure, gcp)",
+      1
+    ],
+    [
+      "ci/cd (e.g., jenkins, gitlab ci/cd, github actions)",
+      1
+    ],
+    [
+      "docker",
+      1
+    ],
+    [
+      "kubernetes",
+      1
+    ],
+    [
+      "unit testing frameworks (e.g., junit, mockito)",
+      1
+    ],
+    [
+      "integration testing",
+      1
+    ],
+    [
+      "security frameworks (e.g., spring security)",
+      1
+    ],
+    [
+      "sql (advanced usage, schema design)",
+      1
+    ],
+    [
+      "postgresql (proven usage)",
+      1
+    ],
+    [
+      "mysql (proven usage)",
+      1
+    ],
+    [
+      "hibernate (proven usage)",
+      1
+    ],
+    [
+      "jpa (proven usage)",
+      1
+    ],
+    [
+      "rxjs (proven usage)",
+      1
+    ],
+    [
+      "clean architecture (proven usage)",
+      1
+    ],
+    [
+      "solid principles (proven usage)",
+      1
+    ],
+    [
+      "design patterns (proven usage)",
+      1
+    ],
+    [
+      "maven",
+      1
+    ],
+    [
+      "gradle",
+      1
+    ],
+    [
+      "leadership in full-stack development",
+      1
+    ]
+  ]
+}

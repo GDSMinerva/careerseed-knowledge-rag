@@ -1,0 +1,128 @@
+[
+  {
+    "targetJobTitle": "Full Stack Java Developer",
+    "analysisScore": 45,
+    "experienceLevel": "Junior",
+    "overallSummary": "The candidate possesses foundational Java/Spring Boot and Angular skills but presents a misleading work history with future-dated entries. Significant gaps exist in modern DevOps, cloud, and proven architectural design, making them unsuitable for a competitive Full Stack Java role.",
+    "strengths": "[\"Demonstrated practical experience with Angular (multiple versions) and Spring Boot.\",\"Proficiency in developing and integrating REST and SOAP APIs.\",\"Experience with Agile/Scrum methodologies and certification.\",\"Proven ability to perform application migrations (Angular 10 to 19).\",\"Experience with Nginx for application deployment.\"]",
+    "weaknesses": "[\"Misleading Experience Dates: The majority of \\u0027professional experience\\u0027 entries are future-dated, making the \\u00273 ans d\\u0027exp\\u00E9rience\\u0027 claim highly questionable and unprofessional.\",\"Lack of Depth in Backend Architecture: No explicit evidence of designing or implementing complex microservices architectures, advanced security frameworks, or robust testing strategies beyond basic API development.\",\"Absence of Modern DevOps/Cloud Skills: Critical gaps in CI/CD, containerization (Docker/Kubernetes), and cloud platform experience (AWS/Azure/GCP).\",\"Limited Database Detail: Mentions PostgreSQL/MySQL but lacks specifics on database design, optimization, or complex query experience.\",\"Unsubstantiated Skills: Several listed skills (e.g., Microservices, RxJS, Clean Architecture, SOLID, Design Patterns) lack concrete project evidence.\"]",
+    "missingSkills": "[\"Microservices Architecture\",\"Cloud Platforms (AWS, Azure, GCP)\",\"CI/CD (e.g., Jenkins, GitLab CI/CD, GitHub Actions)\",\"Docker\",\"Kubernetes\",\"Unit Testing Frameworks (e.g., JUnit, Mockito)\",\"Integration Testing\",\"Security Frameworks (e.g., Spring Security)\",\"SQL (advanced usage, schema design)\",\"PostgreSQL (proven usage)\",\"MySQL (proven usage)\",\"Hibernate (proven usage)\",\"JPA (proven usage)\",\"RxJS (proven usage)\",\"Clean Architecture (proven usage)\",\"SOLID Principles (proven usage)\",\"Design Patterns (proven usage)\",\"Maven\",\"Gradle\"]"
+  },
+  {
+    "targetJobTitle": "Java Developer",
+    "analysisScore": 55,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate demonstrates relevant Java/Spring Boot/Angular experience but presents a confusing work history with an ongoing degree. Lacks explicit evidence for strong programming fundamentals and soft skills.",
+    "strengths": "[\"Proven experience with Java, Spring Boot, and Angular in professional settings.\",\"Demonstrated ability to perform Angular application migrations (Angular 10 to 19).\",\"Experience integrating both REST and SOAP web services.\",\"Solid understanding and application of Agile/Scrum methodologies.\"]",
+    "weaknesses": "[\"Misleading presentation of an academic \\u0027Projet fin d\\u2019etude\\u0027 under professional experience, with future dates, which raises concerns about accuracy and judgment.\",\"The engineering degree is listed as ongoing (2022-2025), which directly contradicts the claimed 3\\u002B years of professional experience without clear explanation of concurrent studies/work.\",\"Lack of explicit, concrete evidence demonstrating \\u0027strong programming fundamentals\\u0027 beyond framework usage, which is a critical requirement.\",\"Insufficient evidence for critical soft skills like \\u0027communication\\u0027 and \\u0027problem-solving\\u0027 beyond mere mentions.\",\"Several listed technical skills (e.g., Clean Architecture, SOLID, Design Patterns, React) lack any supporting project context or demonstrated application.\"]",
+    "missingSkills": "[\"Strong programming fundamentals\",\"Good communication skills\",\"React\",\"Clean Architecture\",\"SOLID Principles\",\"Design Patterns\",\"Problem Solving\",\"Autonomy\"]"
+  },
+  {
+    "targetJobTitle": "React Developer",
+    "analysisScore": 50,
+    "experienceLevel": "Junior",
+    "overallSummary": "Analysis temporarily unavailable. Please retry in a moment.",
+    "strengths": "[]",
+    "weaknesses": "[]",
+    "missingSkills": "[\"Strong programming fundamentals\",\"3\\u002B years of experience in the specific tech stack\",\"Good communication and teamwork skills\"]"
+  },
+  {
+    "targetJobTitle": "React Developer",
+    "analysisScore": 50,
+    "experienceLevel": "Junior",
+    "overallSummary": "Analysis temporarily unavailable. Please retry in a moment.",
+    "strengths": "[]",
+    "weaknesses": "[]",
+    "missingSkills": "[\"Strong programming fundamentals\",\"3\\u002B years of experience in the specific tech stack\",\"Good communication and teamwork skills\"]"
+  },
+  {
+    "targetJobTitle": "AI Researcher",
+    "analysisScore": 35,
+    "experienceLevel": "Junior",
+    "overallSummary": "A student with foundational AI/ML project experience, but critically lacks the required professional experience and depth for an AI Researcher role. Not a match for this position.",
+    "strengths": "[\"Demonstrated practical application of Machine Learning and Computer Vision concepts through projects.\",\"Proficiency in Python and relevant AI/ML libraries (scikit-learn, OpenCV).\",\"Ability to build full-stack applications (FastAPI, React, PostgreSQL) at a foundational level.\"]",
+    "weaknesses": "[\"Critical lack of professional experience (0 years vs. 3\\u002B required for the target role).\",\"Projects are academic in nature and do not demonstrate real-world scale, impact, or complexity expected for a Researcher.\",\"No explicit evidence of communication or teamwork skills, which are required.\",\"Many listed skills (e.g., Java, C, AWS, Docker) lack any substantiating project work or context.\",\"Unprofessional listing of future project dates (2025) for completed work.\"]",
+    "missingSkills": "[\"Good communication and teamwork skills\",\"Strong programming fundamentals\"]"
+  },
+  {
+    "targetJobTitle": "Backend Developer",
+    "analysisScore": 25,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate is a student with no completed professional experience. The listed 'experience' and 'projects' are future-dated, indicating a severe mismatch for a role requiring 3+ years of experience.",
+    "strengths": "[\"Certifications in AWS, Linux, and Networking\",\"Demonstrated interest in a broad range of modern technologies\"]",
+    "weaknesses": "[\"Zero completed professional work experience\",\"All listed \\u0027experience\\u0027 and \\u0027projects\\u0027 are future-dated, misrepresenting actual achievements\",\"Lack of demonstrated soft skills (communication, teamwork)\",\"Does not meet the 3\\u002B years of experience requirement\",\"CV presentation issues (e.g., \\u0027Frensh\\u0027, future dates as past achievements)\"]",
+    "missingSkills": "[\"Communication skills\",\"Teamwork skills\",\"Proven experience with specific tech stack (beyond planned projects)\"]"
+  },
+  {
+    "targetJobTitle": "DevOps Engineer",
+    "analysisScore": 75,
+    "experienceLevel": "Mid-level",
+    "overallSummary": "Highly capable candidate with 3 years of direct DevOps experience, strong cloud expertise, and IaC proficiency. Well-suited for a DevOps Engineer role, though recent experience is limited.",
+    "strengths": "[\"Extensive hands-on experience with Azure DevOps and GitHub Actions for CI/CD automation.\",\"Proven expertise in Infrastructure as Code using Terraform, ARM Templates, and Ansible.\",\"Strong cloud platform experience (Azure, AWS) with demonstrated use of specific services.\",\"Holds relevant certifications: Azure Solutions Architect, Azure DevOps Engineer, Kubernetes Certified Application Developer.\",\"Demonstrated full-stack development background, providing a holistic understanding for DevOps.\",\"Experience leading teams and delivering complex cloud and DevOps solutions in a consulting capacity.\"]",
+    "weaknesses": "[\"Limited explicit experience with common DevOps monitoring, logging, and observability tools (e.g., Prometheus, Grafana, ELK stack).\",\"Python scripting proficiency, while likely, is not explicitly demonstrated with specific projects or detailed work.\",\"Current role as Software Engineer is too recent (1 month) to provide substantial, relevant experience for this application.\",\"While certifications are present, the depth of practical experience with *all* listed Azure services is not uniformly detailed.\",\"The CV\\u0027s primary title \\u0022Full Stack Software Developer\\u0022 does not immediately align with a dedicated DevOps role.\"]",
+    "missingSkills": "[\"Monitoring Tools (e.g., Prometheus, Grafana)\",\"Logging Tools (e.g., ELK Stack, Splunk)\",\"Observability Platforms (e.g., Datadog, New Relic)\"]"
+  },
+  {
+    "targetJobTitle": "Security Engineer",
+    "analysisScore": 15,
+    "experienceLevel": "Junior",
+    "overallSummary": "This candidate is a student with a single, future-dated full-stack internship. They lack any demonstrable security engineering experience and fail to meet the 3+ years of professional experience required for this role.",
+    "strengths": "[\"Solid programming fundamentals across multiple languages (Python, JavaScript, C, Java).\",\"Practical experience developing a full-stack web application using modern frameworks (React, Flask).\",\"Ability to deliver a complete application with features like data visualization and API integration.\",\"Proactive in pursuing technical certifications (Linux\\u002B, Network\\u002B, AWS Academy).\"]",
+    "weaknesses": "[\"Zero professional experience; the only listed experience is a 1-month internship dated in the future (06/2025 \\u2013 07/2025).\",\"Complete lack of demonstrable security engineering experience or security-focused projects.\",\"Fails to meet the critical requirement of 3\\u002B years of experience in the specific tech stack (or any tech stack).\",\"No evidence of communication or teamwork skills, which are explicitly required.\",\"CV is not tailored for a security role, focusing almost entirely on general full-stack development.\"]",
+    "missingSkills": "[\"Communication skills\",\"Teamwork skills\",\"Application Security (practical experience)\",\"Secure Coding Practices (practical experience)\",\"Vulnerability Management\",\"Threat Modeling\",\"Security Architecture\",\"Cloud Security (practical experience beyond academy badge)\",\"Network Security (practical experience beyond certification)\",\"System Security (practical experience beyond certification)\",\"Incident Response\",\"Security Tools (e.g., SIEM, IDS/IPS, WAF)\"]"
+  },
+  {
+    "targetJobTitle": "Cybersecurity Analyst",
+    "analysisScore": 20,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate is a student with foundational full-stack development skills, but critically lacks the required 3+ years of experience and specific cybersecurity expertise for this analyst role. A significant mismatch.",
+    "strengths": "[\"Demonstrated ability to develop and deploy a full-stack web application\",\"Proficiency in modern web development frameworks and languages (React, Flask, Python, JavaScript)\",\"Practical experience with database design and API development\"]",
+    "weaknesses": "[\"Complete lack of direct cybersecurity experience or projects relevant to an analyst role\",\"Significant experience gap: Candidate is a student, not meeting the 3\\u002B years requirement\",\"No evidence of communication or teamwork skills, which are explicitly required\",\"CV is heavily geared towards software development, not cybersecurity, indicating a poor fit for the target role\",\"Reliance on certifications for skills like AWS, Linux, Docker, Kubernetes without practical application proof\"]",
+    "missingSkills": "[\"Good communication and teamwork skills\",\"Cybersecurity domain knowledge (e.g., vulnerability assessment, incident response, security tools, network security, SIEM)\",\"Practical experience with security frameworks or methodologies\"]"
+  },
+  {
+    "targetJobTitle": "Full Stack Developer",
+    "analysisScore": 25,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate is a student with no professional experience, applying for a role requiring 3+ years. Significant experience and skill gaps make them unsuitable for this position.",
+    "strengths": "[\"Demonstrated ability to complete a full-stack web project (React/Flask/SQLite)\",\"Proactive in pursuing technical certifications (AWS, Linux\\u002B, Networking fundamentals)\",\"Clear interest in application security and secure coding practices\"]",
+    "weaknesses": "[\"Zero professional work experience; the listed internship is in the future.\",\"Critical gap in required experience (3\\u002B years) for the target role.\",\"Lack of concrete evidence for many listed technical skills (e.g., C, Java, Docker, Kubernetes, AWS practical use).\",\"No demonstration or evidence of communication or teamwork skills.\",\"Misleading presentation of a future internship as current/past experience.\"]",
+    "missingSkills": "[\"Strong programming fundamentals (beyond basic project application)\",\"Good communication skills\",\"Teamwork skills\",\"C (proven application)\",\"Java (proven application)\",\"Docker (proven application)\",\"Kubernetes (proven application)\",\"AWS (proven practical experience)\"]"
+  },
+  {
+    "targetJobTitle": "Lead Software Engineer",
+    "analysisScore": 65,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate demonstrates strong full-stack and DevOps skills with significant Azure experience. However, explicit evidence of leading full-stack architectural design and deep scalability expertise for a Lead role is lacking.",
+    "strengths": "[\"Strong Azure Cloud proficiency with diverse service usage and certifications (Solutions Architect, DevOps Engineer).\",\"Demonstrated expertise in DevOps practices, including IaC (Terraform, ARM) and CI/CD with Azure DevOps/GitHub Actions.\",\"Proven full-stack development capabilities across web (Angular, React, C#, Java) and mobile (React Native, Android).\",\"Experience with niche areas like IoT and Healthcare Integrations (FHIR).\",\"Strong academic background with high GPAs from reputable universities.\"]",
+    "weaknesses": "[\"Limited explicit evidence of leading full-stack architectural design and implementation for a team, critical for a \\u0027Lead\\u0027 role.\",\"Lack of explicit details on designing and implementing scalable solutions for high-traffic web/mobile applications.\",\"Relatively short professional experience (approx. 3 years 3 months) for a \\u0027Lead Software Engineer\\u0027 position.\",\"The most recent role at Microsoft lacks any descriptive details, hindering assessment of current contributions.\",\"While many Azure services are listed, the depth of \\u0027architecting cloud-native solutions\\u0027 beyond specific project implementations isn\\u0027t fully articulated.\"]",
+    "missingSkills": "[\"Leadership in Full-Stack Development\",\"Designing for Scalability\",\"Deep Expertise in Architecting Cloud-Native Solutions\"]"
+  },
+  {
+    "targetJobTitle": "Security Engineer",
+    "analysisScore": 25,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate is a student with strong project experience in AI/ML and full-stack web development. Lacks professional experience and specific, demonstrable security engineering expertise required for this role.",
+    "strengths": "[\"Strong project-based experience in AI/ML and full-stack web development for a student profile.\",\"Demonstrated ability to build functional applications from concept to implementation.\",\"Solid foundational grasp of core programming and data science concepts.\"]",
+    "weaknesses": "[\"Zero professional work experience, directly failing the \\u00273\\u002B years of experience\\u0027 requirement.\",\"Critical lack of concrete, demonstrable experience in core security engineering domains beyond basic API authentication.\",\"Over-reliance on \\u0027passions\\u0027 and listed skills without project context for critical areas like Cloud/DevOps and advanced security.\",\"No explicit evidence of communication or teamwork skills, which are explicit job requirements.\",\"CV is heavily skewed towards AI/Web Development, not tailored for a Security Engineer role.\"]",
+    "missingSkills": "[\"Deep security engineering expertise (e.g., threat modeling, vulnerability assessment, secure SDLC, network security, incident response, advanced cryptography, security auditing, compliance frameworks, penetration testing, secure code review)\",\"AWS (proven experience)\",\"Docker (proven experience)\",\"Communication skills\",\"Teamwork skills\",\"Java (proven experience)\",\"C (proven experience)\",\"MySQL (proven experience)\",\"Oracle (proven experience)\",\"pytest (proven experience)\",\"JUnit (proven experience)\",\"Jest (proven experience)\",\"Vite (proven experience)\"]"
+  },
+  {
+    "targetJobTitle": "AI Researcher",
+    "analysisScore": 15,
+    "experienceLevel": "Junior",
+    "overallSummary": "This candidate is a software engineering student with 2 months of full-stack web development internship experience. They possess foundational programming skills but completely lack the AI/ML research experience and the required 3+ years for this role.",
+    "strengths": "[\"Demonstrated ability to develop and deliver a full-stack web application from concept to deployment.\",\"Solid foundational programming skills, including data structures and OOP.\",\"Proactive in acquiring foundational technical certifications (AWS, Linux, Networking).\"]",
+    "weaknesses": "[\"Zero demonstrable experience in AI/ML or research methodologies, which is critical for an AI Researcher role.\",\"Significantly lacks the required 3\\u002B years of experience; only 2 months of internship experience is noted.\",\"The candidate\\u0027s profile and experience are entirely focused on full-stack web development, not AI research.\",\"Summary indicates seeking an \\u0027internship or entry-level role,\\u0027 which is misaligned with a researcher position requiring 3\\u002B years of experience.\"]",
+    "missingSkills": "[\"AI/ML algorithms\",\"Machine Learning frameworks (e.g., TensorFlow, PyTorch, scikit-learn)\",\"Data Science\",\"Research methodologies\",\"Statistical modeling\",\"Natural Language Processing (NLP)\",\"Computer Vision\",\"Deep Learning\",\"Strong evidence of communication and teamwork skills in a research context\"]"
+  },
+  {
+    "targetJobTitle": "C# .NET Developer",
+    "analysisScore": 10,
+    "experienceLevel": "Junior",
+    "overallSummary": "Candidate is a student with no professional experience, seeking an entry-level role. Lacks any C# .NET skills or experience, making them entirely unsuitable for this position.",
+    "strengths": "[\"Proactive in acquiring certifications (AWS, CompTIA).\",\"Strong academic foundation in Software Engineering (currently pursuing).\",\"Demonstrated ability to work on full-stack projects (albeit future-dated).\"]",
+    "weaknesses": "[\"Zero professional work experience; all listed \\u0027experience\\u0027 and projects are future-dated.\",\"Complete absence of C# or .NET experience, which is the core requirement for this role.\",\"Lack of any evidence for required soft skills such as communication and teamwork.\",\"Misleading presentation of future activities as current or past experience.\",\"Skills like Docker and Kubernetes are merely listed without any demonstrable application.\"]",
+    "missingSkills": "[\"C#\",\".NET\",\"Communication skills\",\"Teamwork skills\",\"Proven Docker experience\",\"Proven Kubernetes experience\"]"
+  }
+]
