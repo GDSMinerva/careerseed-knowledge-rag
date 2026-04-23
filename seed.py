@@ -22,7 +22,7 @@ def seed_collection(name, documents, metadatas, ids):
         embeddings=model.encode(documents).tolist(),
         metadatas=metadatas
     )
-    print(f"✅ Seeded '{name}' with {len(documents)} entries.")
+    print(f"Seeded '{name}' with {len(documents)} entries.")
 
 print("Loading data and generating embeddings (this may take a minute)...")
 
@@ -53,4 +53,4 @@ pk_docs = [p["text"] for p in pk]
 pk_ids = [p["id"] for p in pk]
 seed_collection("platform_knowledge", pk_docs, [{"type": "platform_doc"}] * len(pk_docs), pk_ids)
 
-print("\n🚀 All collections seeded successfully. ChromaDB is ready.")
+print("\nAll collections seeded successfully. ChromaDB is ready.")

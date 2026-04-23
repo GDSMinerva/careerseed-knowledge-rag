@@ -1,50 +1,18 @@
 [
   {
-    "id": "rule_option_length",
-    "text": "MCQ quality rule: All four answer options must be similar in character length — within 20 characters of each other. If one option is significantly shorter, add a precise technical qualifier to equalize lengths."
-  },
-  {
-    "id": "rule_correct_position",
-    "text": "MCQ quality rule: The correct answer must not be placed systematically at the same position. Deliberately vary the correctOptionIndex across consecutive questions so no position dominates."
-  },
-  {
-    "id": "rule_correct_not_longest",
-    "text": "MCQ quality rule: The correct answer must not always be the most detailed or longest option. Length alone should not signal correctness to the candidate."
-  },
-  {
     "id": "rule_plausible_distractors",
-    "text": "MCQ quality rule: Every wrong option must represent a real, common misconception or a plausible alternative that an intermediate developer might genuinely choose. Never use obviously wrong fillers."
-  },
-  {
-    "id": "rule_contextual_wrong",
-    "text": "MCQ quality rule: At least one wrong option per question should be technically true in a different context but wrong for this specific question. This tests conceptual precision."
-  },
-  {
-    "id": "rule_no_all_of_above",
-    "text": "MCQ quality rule: Never use 'All of the above', 'None of the above', or 'Both A and B' as answer options. These are pattern shortcuts that reduce test validity."
-  },
-  {
-    "id": "rule_topic_variety",
-    "text": "MCQ quality rule: Consecutive questions must not cover the exact same sub-topic. If two questions address the same concept, separate them with at least 3 other questions."
-  },
-  {
-    "id": "rule_architecture_mix",
-    "text": "MCQ quality rule: For every 5 MCQs, include at least 1 system design or architecture-level question testing higher-order reasoning, not just syntax knowledge."
-  },
-  {
-    "id": "rule_difficulty_spiral",
-    "text": "MCQ quality rule: Distribute difficulty in a spiral pattern across the question set: easy, medium, hard, medium, easy. Avoid clustering all hard questions at the end."
-  },
-  {
-    "id": "rule_code_snippet",
-    "text": "MCQ quality rule: At least 20 percent of MCQ questions should include a code snippet and ask the candidate to identify output, a bug, or the correct behavior."
+    "text": "Every wrong option must represent a plausible alternative or common misconception. Never use obviously wrong fillers."
   },
   {
     "id": "rule_single_best_answer",
-    "text": "MCQ quality rule: Each question stem must have exactly one unambiguously correct best answer. If two options could be correct, rewrite the question to add a specific constraint."
+    "text": "Each question must have exactly one unambiguously correct best answer."
   },
   {
-    "id": "rule_no_negative_phrasing",
-    "text": "MCQ quality rule: Avoid negatively phrased questions such as 'Which of the following is NOT correct?' unless the misconception being tested specifically requires it."
+    "id": "rule_topic_variety",
+    "text": "Ensure topics vary across questions. Avoid repeating the exact same concept consecutively."
+  },
+  {
+    "id": "rule_no_all_of_above",
+    "text": "Never use 'All of the above', 'None of the above', or 'Both A and B' as answer options."
   }
 ]
