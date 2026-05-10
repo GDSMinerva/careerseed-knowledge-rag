@@ -12,9 +12,9 @@ from issue_7_cv_scoring.pipeline import process_cv_scoring
 
 app = FastAPI(title="CareerSeed Knowledge RAG", version="1.0.0")
 
-# Setup ChromaDB & Model
-BASE_DIR = os.path.dirname(__file__)
-client = chromadb.PersistentClient(path=os.path.join(BASE_DIR, "chroma_db"))
+# Setup ChromaDB in-memory mode & Model
+# Use in-memory client for Render deployment instead of persistent storage
+client = chromadb.Client()
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
 @app.on_event("startup")
@@ -104,3 +104,9 @@ def health():
         "status": "ok", 
         "collections": [c.name for c in client.list_collections()]
     }
+
+
+if __name__ == "__main__":
+    import uvicorn
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("main:app", host="0.0.0.0", port=port)
